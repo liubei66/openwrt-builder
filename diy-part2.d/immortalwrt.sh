@@ -31,8 +31,6 @@ rm -rf package/feeds/luci/luci-app-clientstatus
 rm -rf package/lucky
 rm -rf feeds/luci/luci-theme-argon
 
-rm -rf patches/feeds/argon/root/etc/config/argon/100-luci-theme-argon-defaults.patch
-
 
 [ -f package/feeds/luci/luci-app-ksmbd/root/usr/share/luci/menu.d/luci-app-ksmbd.json ] && sed -i 's#admin/services/ksmbd#admin/nas/ksmbd#g' package/feeds/luci/luci-app-ksmbd/root/usr/share/luci/menu.d/luci-app-ksmbd.json
 
