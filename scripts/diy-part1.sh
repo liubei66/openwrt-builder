@@ -37,7 +37,7 @@ git clone https://github.com/jerrykuku/luci-theme-argon.git
 git clone https://github.com/jerrykuku/luci-app-argon-config.git
 git clone https://github.com/sirpdboy/luci-app-lucky.git
 git clone https://github.com/kenzok8/openwrt-daede.git
-
+git clone https://github.com/naoki66/OpenWrt_AC-Controller.git
 npm install -g pnpm
 
 popd
